@@ -24,7 +24,7 @@ export const DEMO_USERS: DemoUser[] = [
     role: "superadmin",
     name: "Raden Kusuma",
     title: "Administrator Sistem",
-    unit: "Simulasi BPJS Kesehatan"
+    unit: "Laboratorium BPJS Kesehatan"
   },
   {
     username: "admin.faskes",
@@ -32,7 +32,7 @@ export const DEMO_USERS: DemoUser[] = [
     role: "admin_faskes",
     name: "Dewi Anggraeni",
     title: "Admin Faskes Tingkat 1",
-    unit: "Klinik Pratama Sehat Bersama"
+    unit: "Puskesmas Menteng"
   },
   {
     username: "dokter",
@@ -55,7 +55,7 @@ export const DEMO_USERS: DemoUser[] = [
     password: "bpjs123",
     role: "manajemen",
     name: "Bayu Pratama",
-    title: "Analis Manajemen BPJS",
+    title: "Analis Manajemen",
     unit: "Kantor Cabang Jakarta Pusat"
   },
   {
@@ -64,7 +64,7 @@ export const DEMO_USERS: DemoUser[] = [
     role: "peserta",
     name: "Budi Santoso",
     title: "Peserta BPJS Aktif",
-    unit: "Kelas 3 · Puskesmas Menteng",
+    unit: "Kelas 1 · Puskesmas Menteng",
     pesertaNoKartu: "0001234567890001",
     cardLabel: "Peserta Aktif"
   },
@@ -73,20 +73,20 @@ export const DEMO_USERS: DemoUser[] = [
     password: "bpjs123",
     role: "peserta",
     name: "Ratna Puspita",
-    title: "Peserta Non-Aktif · Tunggakan 2 Bulan",
-    unit: "Kelas 2 · Puskesmas Koja",
-    pesertaNoKartu: "0001234567890018",
-    cardLabel: "Peserta · Tunggakan"
+    title: "Peserta Non-Aktif · Tunggakan 3 Bulan",
+    unit: "Kelas 1 · Puskesmas Menteng",
+    pesertaNoKartu: "0001234567890020",
+    cardLabel: "Non-Aktif · Tunggakan"
   },
   {
     username: "peserta.faskes",
     password: "bpjs123",
     role: "peserta",
     name: "Yusuf Maulana",
-    title: "Peserta Non-Aktif · Belum Punya Faskes",
-    unit: "Kelas 3 · Belum terdaftar faskes",
-    pesertaNoKartu: "0001234567890017",
-    cardLabel: "Peserta · Tanpa Faskes"
+    title: "Peserta Non-Aktif · Tanpa Faskes Terdaftar",
+    unit: "Kelas 3 · Belum terdaftar",
+    pesertaNoKartu: "0001234567890100",
+    cardLabel: "Non-Aktif · Tanpa Faskes"
   }
 ];
 
