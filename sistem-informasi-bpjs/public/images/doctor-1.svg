@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" role="img" aria-label="Ilustrasi dokter laki-laki tersenyum">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0f6f8"/>
+      <stop offset="1" stop-color="#b9e6ec"/>
+    </linearGradient>
+    <radialGradient id="skin" cx="38%" cy="28%" r="82%">
+      <stop offset="0" stop-color="#fbd9bb"/>
+      <stop offset="55%" stop-color="#f2c39f"/>
+      <stop offset="100%" stop-color="#dda37a"/>
+    </radialGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a4853"/>
+      <stop offset="55%" stop-color="#242e37"/>
+      <stop offset="100%" stop-color="#161e25"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e8f2f5"/>
+    </linearGradient>
+    <linearGradient id="scrub" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#74bfdc"/>
+      <stop offset="100%" stop-color="#3f8fb0"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7899a3"/>
+      <stop offset="100%" stop-color="#2f4d58"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="750" fill="url(#bg)"/>
+  <circle cx="508" cy="132" r="148" fill="#ffffff" opacity="0.28"/>
+  <circle cx="86" cy="640" r="176" fill="#ffffff" opacity="0.22"/>
+  <circle cx="96" cy="120" r="48" fill="#8fdde4" opacity="0.35"/>
+  <g fill="#ffffff" opacity="0.5">
+    <rect x="492" y="596" width="12" height="38" rx="6"/>
+    <rect x="479" y="609" width="38" height="12" rx="6"/>
+    <rect x="92" y="182" width="10" height="30" rx="5"/>
+    <rect x="82" y="192" width="30" height="10" rx="5"/>
+  </g>
+
+  <!-- rambut belakang -->
+  <path d="M196 302C192 196 236 148 300 148C364 148 408 196 404 302C400 262 388 236 364 224C338 212 262 212 236 224C212 236 200 262 196 302Z" fill="url(#hair)"/>
+
+  <!-- leher -->
+  <path d="M260 400L260 500Q300 526 340 500L340 400Z" fill="url(#skin)"/>
+  <path d="M260 452Q300 488 340 452L340 500Q300 526 260 500Z" fill="#d99f78" opacity="0.5"/>
+
+  <!-- tubuh dan jas -->
+  <path d="M140 750C142 600 190 500 300 500C410 500 458 600 460 750Z" fill="url(#coat)" stroke="#d6e6ec" stroke-width="3"/>
+  <path d="M140 750C142 620 176 542 232 498L252 750Z" fill="#eaf4f7" opacity="0.85"/>
+  <path d="M460 750C458 620 424 542 368 498L348 750Z" fill="#eaf4f7" opacity="0.85"/>
+  <path d="M250 500L300 660L350 500Z" fill="url(#scrub)"/>
+  <path d="M238 496L252 499L300 660L286 750L154 750C159 622 187 542 238 496Z" fill="url(#coat)" stroke="#d6e6ec" stroke-width="2.5"/>
+  <path d="M362 496L348 499L300 660L314 750L446 750C441 622 413 542 362 496Z" fill="url(#coat)" stroke="#d6e6ec" stroke-width="2.5"/>
+  <path d="M238 496L252 499L300 660" fill="none" stroke="#cfe2e9" stroke-width="2" opacity="0.9"/>
+  <path d="M362 496L348 499L300 660" fill="none" stroke="#cfe2e9" stroke-width="2" opacity="0.9"/>
+  <path d="M300 660L286 750" fill="none" stroke="#dbe9ee" stroke-width="2.5"/>
+  <path d="M300 660L314 750" fill="none" stroke="#dbe9ee" stroke-width="2.5"/>
+
+  <!-- saku dan kartu identitas -->
+  <g>
+    <rect x="182" y="620" width="64" height="48" rx="8" fill="#f8fcfd" stroke="#cfe3ea" stroke-width="2"/>
+    <rect x="190" y="628" width="15" height="19" rx="3" fill="#8fd3dc"/>
+    <rect x="211" y="630" width="27" height="4" rx="2" fill="#c7dde4"/>
+    <rect x="211" y="639" width="20" height="4" rx="2" fill="#c7dde4"/>
+    <rect x="190" y="654" width="46" height="4" rx="2" fill="#dbeaf0"/>
+    <rect x="352" y="624" width="54" height="40" rx="7" fill="#f8fcfd" stroke="#cfe3ea" stroke-width="2"/>
+    <rect x="360" y="632" width="12" height="16" rx="3" fill="#8fd3dc"/>
+    <rect x="378" y="634" width="20" height="4" rx="2" fill="#c7dde4"/>
+    <rect x="378" y="642" width="14" height="4" rx="2" fill="#c7dde4"/>
+  </g>
+
+  <!-- kepala -->
+  <ellipse cx="196" cy="322" rx="17" ry="26" fill="url(#skin)"/>
+  <ellipse cx="404" cy="322" rx="17" ry="26" fill="url(#skin)"/>
+  <ellipse cx="300" cy="308" rx="108" ry="119" fill="url(#skin)"/>
+  <ellipse cx="300" cy="404" rx="57" ry="20" fill="#d79b73" opacity="0.28"/>
+
+  <!-- rambut depan -->
+  <path d="M198 268C198 190 245 152 300 152C362 152 406 192 404 268C388 228 356 206 312 206C268 206 226 226 198 268Z" fill="url(#hair)"/>
+  <path d="M204 270C214 202 252 174 300 174C348 174 388 202 396 270C374 232 344 218 300 218C256 218 226 232 204 270Z" fill="url(#hair)"/>
+  <path d="M204 300L204 344L216 350L222 308Z" fill="#242e37"/>
+  <path d="M396 300L396 344L384 350L378 308Z" fill="#242e37"/>
+  <path d="M300 152C268 152 236 172 218 204C246 186 272 182 300 184C328 182 354 186 382 204C364 172 332 152 300 152Z" fill="#485660" opacity="0.45"/>
+
+  <!-- wajah -->
+  <path d="M242 294Q262 282 282 292" fill="none" stroke="#2b2421" stroke-width="7" stroke-linecap="round"/>
+  <path d="M318 292Q338 282 358 294" fill="none" stroke="#2b2421" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="262" cy="320" rx="12" ry="14" fill="#2c3a44"/>
+  <ellipse cx="338" cy="320" rx="12" ry="14" fill="#2c3a44"/>
+  <circle cx="266" cy="315" r="4" fill="#ffffff" opacity="0.95"/>
+  <circle cx="342" cy="315" r="4" fill="#ffffff" opacity="0.95"/>
+  <path d="M300 324C295 338 294 344 302 345" fill="none" stroke="#cf9671" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="238" cy="350" rx="17" ry="9" fill="#f2a29a" opacity="0.28"/>
+  <ellipse cx="362" cy="350" rx="17" ry="9" fill="#f2a29a" opacity="0.28"/>
+  <path d="M278 360Q300 382 322 360Q300 392 278 360Z" fill="#b9635d"/>
+
+  <!-- stetoskop -->
+  <path d="M248 505C248 560 268 592 300 592C332 592 352 560 352 505" fill="none" stroke="#2d4b57" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="300" cy="596" r="22" fill="url(#metal)" stroke="#243d47" stroke-width="5"/>
+  <circle cx="300" cy="596" r="10" fill="#cfe8ee"/>
+  <circle cx="300" cy="596" r="4" fill="#8fbcc7"/>
+</svg>

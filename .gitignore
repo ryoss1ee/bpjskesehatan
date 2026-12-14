@@ -1,0 +1,7 @@
+node_modules/
+frontend/dist/
+mysql-data/
+mysql/*.log
+backend/server.pid
+.env
+*.log
